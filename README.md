@@ -1,4 +1,4 @@
-Probability
+Probability an Amazing projects
 ===========
 
 Programming solutions to problems in probability.
